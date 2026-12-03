@@ -6,83 +6,78 @@
 <title>Alaa Samir | Junior Full-Stack Developer</title>
 <meta name="description" content="Alaa Samir, software engineering student and junior full-stack developer (MEAN stack). Open to junior and remote roles.">
 <style>
-:root{--bg:#0f1720;--card:#18232f;--text:#e8eef4;--muted:#9fb0c0;--accent:#4cc38a;--line:#263545}
-body.light{--bg:#f6f8fa;--card:#fff;--text:#18232f;--muted:#55677a;--accent:#1a8f5c;--line:#d9e1e8}
+:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#6b7390}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
-nav{display:flex;align-items:center;gap:16px;padding:12px 0;flex-wrap:wrap}
-nav a{color:var(--muted);text-decoration:none;font-size:15px}
-nav a:hover{color:var(--accent)}
-nav .sp{flex:1}
-button{font:inherit;cursor:pointer}
-.toggle{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px}
-.hero{padding:56px 0 32px}
-.hero h1{font-size:clamp(30px,6vw,46px);margin:0 0 8px}
-.hero p{color:var(--muted);font-size:18px;max-width:640px;margin:0 0 20px}
-.btn{display:inline-block;margin:0 8px 8px 0;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;border:1px solid var(--accent);color:var(--accent)}
-.btn.fill{background:var(--accent);color:#06130c}
-section{padding:28px 0}
-h2{margin:0 0 14px;font-size:24px;border-bottom:2px solid var(--accent);display:inline-block;padding-bottom:2px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.chip{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:6px 14px;font-size:14px}
-.chip.on{background:var(--accent);color:#06130c;border-color:var(--accent)}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0 0 10px;color:var(--muted);font-size:15px}
-.tags span{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;margin:0 6px 6px 0;color:var(--muted)}
-.card a{color:var(--accent);font-size:14px}
-ul.plain{padding-left:18px;margin:0}
-footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:20px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.sans{font-family:"Helvetica Neue",Arial,sans-serif}
+header{padding:22px 0;border-bottom:1px solid var(--soft)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.mono{font-size:22px;letter-spacing:.14em;color:var(--navy);text-transform:uppercase}
+nav a{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);text-decoration:none;margin-left:16px}
+nav a:hover{color:var(--gold)}
+.hero{background:var(--navy);color:var(--cream);padding:72px 0 64px;text-align:center}
+.hero .kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-weight:400;font-size:clamp(36px,10vw,64px);line-height:1.1;margin:18px 0 8px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.rule{width:64px;height:1px;background:var(--gold);margin:22px auto}
+.hero p{max-width:520px;margin:0 auto 28px;color:#dcd6c6;font-size:19px}
+.btn{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:13px 26px;border:1px solid var(--gold);color:var(--gold);margin:0 6px 10px}
+.btn.fill{background:var(--gold);color:var(--navy)}
+section{padding:60px 0 8px}
+h2{font-weight:400;font-size:30px;color:var(--navy);margin:0 0 6px}
+h2 + .rule{margin:10px 0 24px}
+.rule.l{margin-left:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.chip{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.06em;border:1px solid var(--gold);color:var(--navy);background:transparent;padding:7px 16px;border-radius:999px;cursor:pointer}
+.chip.on{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.skills .chip{cursor:default;background:#fff}
+.proj{border-top:1px solid var(--soft);padding:22px 0}
+.proj:last-child{border-bottom:1px solid var(--soft)}
+.proj h3{font-weight:400;font-size:22px;color:var(--navy);margin:0}
+.proj h3 span{color:var(--gold);font-style:italic;font-size:16px;margin-right:8px}
+.proj p{margin:6px 0}
+.proj small{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.proj a,.contact a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold)}
+ul{padding-left:20px;margin:0}
+li::marker{color:var(--gold)}
+footer{margin-top:60px;background:var(--navy);color:#c9c3b3;text-align:center;padding:30px 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .hide{display:none}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-<strong>Alaa Samir</strong><span class="sp"></span>
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#training">Training</a><a href="#contact">Contact</a>
-<button class="toggle" id="theme" aria-label="Toggle light and dark">Light / Dark</button>
-</nav></div></header>
+<header><div class="wrap"><span class="mono">Alaa Samir</span><nav><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Junior full-stack developer</div>
+<h1>Hi, I'm <em>Alaa</em> Samir</h1>
+<div class="rule"></div>
+<p>Software engineering student (IT, software track). I build web apps with the MEAN stack. Open to junior and remote roles.</p>
+<a class="btn fill" href="https://www.linkedin.com/in/alaa-samir-ahmed">LinkedIn</a><a class="btn" href="https://github.com/ahmedalaasamir831-cell">GitHub</a>
+</div></div>
 <main class="wrap">
-<div class="hero">
-<h1>Hi, I'm Alaa Samir</h1>
-<p>Software engineering student (IT, software track) and junior full-stack developer. I build web apps with the MEAN stack. Open to junior and remote roles.</p>
-<a class="btn fill" href="https://github.com/ahmedalaasamir831-cell">GitHub</a>
-<a class="btn" href="https://www.linkedin.com/in/alaa-samir-ahmed">LinkedIn</a>
-</div>
-<section id="about"><h2>About</h2>
+<section><h2>About</h2><div class="rule l"></div>
 <p>I study IT at Borg El Arab Technological University and focus on full-stack web development. I like building complete apps: a database, an API and a clean interface. I am looking for a junior or remote role where I can keep learning and ship real features.</p></section>
-<section id="skills"><h2>Skills</h2>
-<div class="chips" id="filters">
-<button class="chip on" data-f="all">All</button><button class="chip" data-f="frontend">Frontend</button><button class="chip" data-f="backend">Backend</button><button class="chip" data-f="lang">Languages</button>
-</div>
-<div class="chips" id="skills-list">
-<span class="chip" data-g="frontend">Angular</span><span class="chip" data-g="frontend">HTML/CSS</span><span class="chip" data-g="frontend lang">JavaScript</span>
-<span class="chip" data-g="backend">Node.js</span><span class="chip" data-g="backend">Express</span><span class="chip" data-g="backend">MongoDB</span><span class="chip" data-g="backend">JWT auth</span>
-<span class="chip" data-g="lang">Java</span><span class="chip" data-g="lang">C</span>
+<section id="skills"><h2>Skills</h2><div class="rule l"></div>
+<div class="chips" id="tabs"><button class="chip on" data-f="all">All</button><button class="chip" data-f="frontend">Frontend</button><button class="chip" data-f="backend">Backend</button><button class="chip" data-f="lang">Languages</button></div>
+<div class="chips skills" id="sk">
+<span class="chip" data-g="frontend">Angular</span><span class="chip" data-g="frontend">HTML/CSS</span><span class="chip" data-g="frontend lang">JavaScript</span><span class="chip" data-g="backend">Node.js</span><span class="chip" data-g="backend">Express</span><span class="chip" data-g="backend">MongoDB</span><span class="chip" data-g="backend">JWT auth</span><span class="chip" data-g="lang">Java</span><span class="chip" data-g="lang">C</span>
 </div></section>
-<section id="projects"><h2>Projects</h2>
-<div class="grid">
-<div class="card"><h3>UniConnect</h3><p>A university social platform built as a team project with the MEAN stack.</p><div class="tags"><span>MongoDB</span><span>Express</span><span>Angular</span><span>Node.js</span></div></div>
-<div class="card"><h3>Task Manager</h3><p>A full-stack task manager with a Node.js backend, JWT login and an Angular frontend.</p><div class="tags"><span>Node.js</span><span>Angular</span><span>JWT</span></div><a href="https://github.com/ahmedalaasamir831-cell/task-manager-mean-stack">View on GitHub</a></div>
-<div class="card"><h3>Auth API</h3><p>A Node.js and Express authentication API with register and login.</p><div class="tags"><span>Node.js</span><span>Express</span></div><a href="https://github.com/ahmedalaasamir831-cell/backend">View on GitHub</a></div>
-<div class="card"><h3>SPEMS</h3><p>An academic project.</p><div class="tags"><span>Academic</span></div></div>
-</div></section>
-<section id="training"><h2>Training</h2>
-<ul class="plain"><li>MEAN-Stack training, NTI</li><li>AI Ambassadors course</li></ul></section>
-<section id="contact"><h2>Contact</h2>
-<p>Find me on <a style="color:var(--accent)" href="https://www.linkedin.com/in/alaa-samir-ahmed">LinkedIn</a> or <a style="color:var(--accent)" href="https://github.com/ahmedalaasamir831-cell">GitHub</a>.</p></section>
+<section id="projects"><h2>Projects</h2><div class="rule l"></div>
+<div class="proj"><h3><span>I.</span>UniConnect</h3><p>A university social platform built as a team project with the MEAN stack.</p><small>MongoDB, Express, Angular, Node.js</small></div>
+<div class="proj"><h3><span>II.</span>Task Manager</h3><p>A full-stack task manager with a Node.js backend, JWT login and an Angular frontend.</p><small>Node.js, Angular, JWT</small><p><a href="https://github.com/ahmedalaasamir831-cell/task-manager-mean-stack">View on GitHub</a></p></div>
+<div class="proj"><h3><span>III.</span>Auth API</h3><p>A Node.js and Express authentication API with register and login.</p><small>Node.js, Express</small><p><a href="https://github.com/ahmedalaasamir831-cell/backend">View on GitHub</a></p></div>
+<div class="proj"><h3><span>IV.</span>SPEMS</h3><p>An academic project.</p><small>Academic</small></div>
+</section>
+<section><h2>Training</h2><div class="rule l"></div><ul><li>MEAN-Stack training, NTI</li><li>AI Ambassadors course</li></ul></section>
+<section id="contact" class="contact"><h2>Contact</h2><div class="rule l"></div>
+<p>Find me on <a href="https://www.linkedin.com/in/alaa-samir-ahmed">LinkedIn</a> or see my code on <a href="https://github.com/ahmedalaasamir831-cell">GitHub</a>.</p></section>
 </main>
-<footer><div class="wrap">&copy; <span id="y"></span> Alaa Samir</div></footer>
+<footer>&copy; <span id="y"></span> Alaa Samir</footer>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
-var b=document.body;if(localStorage.getItem('theme')==='light')b.classList.add('light');
-document.getElementById('theme').onclick=function(){b.classList.toggle('light');localStorage.setItem('theme',b.classList.contains('light')?'light':'dark')};
-document.querySelectorAll('#filters .chip').forEach(function(c){c.onclick=function(){
-document.querySelectorAll('#filters .chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
-var f=c.dataset.f;document.querySelectorAll('#skills-list .chip').forEach(function(s){
-s.classList.toggle('hide',f!=='all'&&s.dataset.g.split(' ').indexOf(f)<0)})}});
+document.querySelectorAll('#tabs .chip').forEach(function(c){c.onclick=function(){
+document.querySelectorAll('#tabs .chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+var f=c.dataset.f;document.querySelectorAll('#sk .chip').forEach(function(s){s.classList.toggle('hide',f!=='all'&&s.dataset.g.split(' ').indexOf(f)<0)})}});
 </script>
 </body></html>
