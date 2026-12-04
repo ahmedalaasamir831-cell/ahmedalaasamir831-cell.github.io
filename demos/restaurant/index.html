@@ -1,48 +1,22 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dar Al Sufra | Sample website design</title><meta name="robots" content="noindex"><style>
-:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#6b7390}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--text);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.75}
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
-.draft{background:var(--soft);color:#5a5233;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;text-align:center;padding:8px 16px}
-header{padding:20px 0;border-bottom:1px solid var(--soft)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
-.mono{font-size:22px;letter-spacing:.14em;color:var(--navy);text-transform:uppercase}
-nav{display:flex;align-items:center;flex-wrap:wrap}
-nav a{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);text-decoration:none;margin-left:16px}
-.langbtn{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;background:transparent;border:1px solid var(--gold);color:var(--navy);padding:5px 12px;margin-left:16px;cursor:pointer;border-radius:999px}
-.hero{background:var(--navy);color:var(--cream);padding:70px 0 60px;text-align:center}
-.kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-.hero h1{font-weight:400;font-size:clamp(34px,10vw,58px);line-height:1.12;margin:16px 0 8px}
-.hero h1 em{color:var(--gold);font-style:italic}
-.rule{width:64px;height:1px;background:var(--gold);margin:22px auto}.rule.l{margin-left:0}
-.hero p{max-width:520px;margin:0 auto 26px;color:#dcd6c6}
-.btn{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:13px 26px;border:1px solid var(--gold);color:var(--gold);margin:0 6px 10px}
-.btn.fill{background:var(--gold);color:var(--navy)}
-section{padding:52px 0 6px}
-h2{font-weight:400;font-size:29px;color:var(--navy);margin:0 0 6px}h2+.rule{margin:10px 0 22px}
-.item{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--soft);padding:14px 0}
-.item:last-child{border-bottom:1px solid var(--soft)}
-.item h3{font-weight:400;font-size:20px;color:var(--navy);margin:0}
-.item p{margin:2px 0 0;font-size:16px;color:var(--muted)}
-.item b{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600;color:var(--gold);white-space:nowrap;font-size:15px}
-.info{border:1px solid var(--soft);background:#fff;padding:18px 22px}
-.info p{margin:4px 0;font-size:17px}
-footer{margin-top:52px;background:var(--navy);color:#c9c3b3;text-align:center;padding:26px 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
-footer a{color:var(--gold);text-decoration:none}
-body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
-body.ar nav a,body.ar .langbtn{margin-left:0;margin-right:16px}
-body.ar .rule.l{margin-right:0;margin-left:auto}
-</style></head><body>
-<div class="draft"><span class="en">Sample design for a business like yours. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي لنشاط مثل نشاطك. الاسم والقائمة والأسعار من وحي الخيال.</span></div>
-<header><div class="wrap"><span class="mono">Dar Al Sufra</span><nav><a href="#menu"><span class="en">Menu</span><span class="ar">القائمة</span></a><a href="#about"><span class="en">About</span><span class="ar">عنّا</span></a><a href="#visit"><span class="en">Visit</span><span class="ar">زورونا</span></a><button class="langbtn" id="lb" type="button">العربية</button></nav></div></header>
-<div class="hero"><div class="wrap"><div class="kicker"><span class="en">Family restaurant</span><span class="ar">مطعم عائلي</span></div><h1><span class="en">Home cooking, <em>shared at the table</em></span><span class="ar">طبخ بيتي، <em>على مائدة واحدة</em></span></h1><div class="rule"></div><p><span class="en">Slow-cooked classics and generous plates for family lunches and Friday gatherings.</span><span class="ar">أطباق تقليدية مطهوّة على مهل، وحصص سخية للغداء العائلي وجمعة الأهل.</span></p>
-<a class="btn fill" href="#menu"><span class="en">See the menu</span><span class="ar">شاهد القائمة</span></a><a class="btn" href="#visit"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div></div>
-<main class="wrap">
-<section id="menu"><h2><span class="en">Menu</span><span class="ar">القائمة</span></h2><div class="rule l"></div><div class="item"><div><h3><span class="en">Lamb mandi</span><span class="ar">مندي لحم</span></h3><p><span class="en">Tender lamb over spiced rice, smoked.</span><span class="ar">لحم طري على أرز متبّل، مدخّن.</span></p></div><b>SAR 68</b></div><div class="item"><div><h3><span class="en">Grilled hammour</span><span class="ar">هامور مشوي</span></h3><p><span class="en">Fresh catch with lemon and herbs.</span><span class="ar">صيد طازج بالليمون والأعشاب.</span></p></div><b>SAR 74</b></div><div class="item"><div><h3><span class="en">Mixed mezze</span><span class="ar">مقبلات مشكلة</span></h3><p><span class="en">Hummus, moutabal, tabbouleh and warm bread.</span><span class="ar">حمص ومتبل وتبولة وخبز ساخن.</span></p></div><b>SAR 42</b></div><div class="item"><div><h3><span class="en">Umm Ali</span><span class="ar">أم علي</span></h3><p><span class="en">Warm milk pudding with nuts and raisins.</span><span class="ar">حلوى الحليب الساخنة بالمكسرات والزبيب.</span></p></div><b>SAR 24</b></div></section>
-<section id="about"><h2><span class="en">About</span><span class="ar">عنّا</span></h2><div class="rule l"></div><p><span class="en">A family restaurant for long lunches. This sample shows a menu people can read on their phone, with a clear reserve button.</span><span class="ar">مطعم عائلي للغداء الطويل. هذا النموذج يعرض قائمة يسهل قراءتها على الهاتف، مع زر حجز واضح.</span></p></section>
-<section id="visit"><h2><span class="en">Visit</span><span class="ar">زورونا</span></h2><div class="rule l"></div><div class="info"><p><span class="en">Open daily 12:00 pm to 12:00 am</span><span class="ar">مفتوح يوميًا من 12 ظهرًا حتى 12 منتصف الليل</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p><p><a class="btn fill" href="#visit" style="margin:8px 0 0"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></p></div></section>
-</main>
-<footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer>
-<script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script>
-</body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dar Al Sufra | Sample website design</title><meta name="robots" content="noindex"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}a{text-decoration:none}
+body{background:#0f2a24;color:#efe3c8;font-family:Georgia,serif;font-size:18px;line-height:1.7}
+.s{background:#091b17;color:#c9a24a;font:12px Arial,sans-serif;text-align:center;padding:7px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid #2b4a42}
+.logo{font-size:21px;letter-spacing:.2em;color:#d9b45a;text-transform:uppercase}
+.lb{font:13px Arial,sans-serif;border:1px solid #d9b45a;background:none;color:#d9b45a;padding:6px 14px;cursor:pointer}
+.hero{text-align:center;padding:56px 22px 40px;background:radial-gradient(circle at 50% 0,#1d4a3f,#0f2a24 70%)}
+.orn{color:#d9b45a;letter-spacing:.6em;font-size:14px}
+h1{font-size:clamp(34px,10vw,54px);font-weight:400;line-height:1.15;margin:16px 0;color:#f6ead0}h1 em{color:#d9b45a}
+.hero p{max-width:440px;margin:0 auto 26px;color:#c9bf9f}
+.b{display:inline-block;background:#d9b45a;color:#0f2a24;font:700 13px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:14px 26px}
+.b.o{background:none;border:1px solid #d9b45a;color:#d9b45a;margin-top:12px}
+section{padding:44px 22px 0;max-width:640px;margin:0 auto}
+h2{font-size:26px;font-weight:400;text-align:center;color:#d9b45a;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
+.cat{font:12px Arial,sans-serif;letter-spacing:.2em;color:#7fa79a;text-transform:uppercase;border-bottom:1px solid #2b4a42;padding:0 0 6px;margin:22px 0 4px}
+.it{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #1d3b34}
+.it h3{margin:0;font-size:20px;font-weight:400;color:#f6ead0}.it p{margin:2px 0 0;font-size:15.5px;color:#a9b5a6}
+.it b{font:600 15px Arial,sans-serif;color:#d9b45a;white-space:nowrap}
+.box{border:1px solid #2b4a42;padding:22px;text-align:center;background:#12332c}
+footer{margin-top:46px;background:#091b17;color:#9fb3a8;text-align:center;padding:22px;font:12px Arial,sans-serif;letter-spacing:.1em}
+footer a{color:#d9b45a}
+</style></head><body><div class="s"><span class="en">Sample design. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي. الاسم والقائمة والأسعار من وحي الخيال.</span></div><div class="top"><span class="logo">Dar Al Sufra</span><button class="lb" id="lb" type="button">العربية</button></div><div class="hero"><div class="orn">&#9670; &#9670; &#9670;</div><h1><span class="en">Home cooking,<br><em>shared at the table</em></span><span class="ar">طبخ بيتي،<br><em>على مائدة واحدة</em></span></h1><p><span class="en">Slow-cooked classics for family lunches and Friday gatherings.</span><span class="ar">أطباق تقليدية مطهوّة على مهل للغداء العائلي وجمعة الأهل.</span></p><a class="b" href="#m"><span class="en">View menu</span><span class="ar">القائمة</span></a><br><a class="b o" href="#v"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div><section id="m"><h2><span class="en">Menu</span><span class="ar">القائمة</span></h2><div class="cat"><span class="en">Mains</span><span class="ar">أطباق رئيسية</span></div><div class="it"><div><h3><span class="en">Lamb mandi</span><span class="ar">مندي لحم</span></h3><p><span class="en">Tender lamb over smoked spiced rice</span><span class="ar">لحم طري على أرز متبّل مدخّن</span></p></div><b>SAR 68</b></div><div class="it"><div><h3><span class="en">Grilled hammour</span><span class="ar">هامور مشوي</span></h3><p><span class="en">Fresh catch, lemon and herbs</span><span class="ar">صيد طازج بالليمون والأعشاب</span></p></div><b>SAR 74</b></div><div class="cat"><span class="en">Starters</span><span class="ar">مقبلات</span></div><div class="it"><div><h3><span class="en">Mixed mezze</span><span class="ar">مقبلات مشكلة</span></h3><p><span class="en">Hummus, moutabal, tabbouleh, warm bread</span><span class="ar">حمص ومتبل وتبولة وخبز ساخن</span></p></div><b>SAR 42</b></div><div class="cat"><span class="en">Dessert</span><span class="ar">حلويات</span></div><div class="it"><div><h3><span class="en">Umm Ali</span><span class="ar">أم علي</span></h3><p><span class="en">Warm milk pudding, nuts and raisins</span><span class="ar">حلوى الحليب الساخنة بالمكسرات والزبيب</span></p></div><b>SAR 24</b></div></section><section id="v"><h2><span class="en">Visit</span><span class="ar">زورونا</span></h2><div class="box"><p><span class="en">Open daily 12:00 pm to 12:00 am</span><span class="ar">مفتوح يوميًا من 12 ظ حتى 12 ل</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p></div></section><footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer><script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script></body></html>
