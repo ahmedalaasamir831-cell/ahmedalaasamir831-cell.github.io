@@ -1,24 +1,112 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mina Grill | Sample website design</title><meta name="robots" content="noindex"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}a{text-decoration:none}
-body{background:#fff;color:#0b2a3d;font-family:"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.55}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mina Grill | Sample website design</title><meta name="robots" content="noindex"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden}
+body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
+a{text-decoration:none;color:inherit}button{font-family:inherit}
+[data-rv]{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.3,1);transition-delay:calc(var(--i,0)*70ms)}
+[data-rv].in{opacity:1;transform:none}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.pane{display:none}.pane.on{display:block;animation:fade .4s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.slw{position:relative}
+.trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+.trk::-webkit-scrollbar{display:none}
+.sl{flex:0 0 82%;scroll-snap-align:center}
+.nav2{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.arw{width:42px;height:42px;border-radius:99px;display:flex;align-items:center;justify-content:center;font-size:18px;cursor:pointer;transition:transform .2s,background .2s}
+.arw:active{transform:scale(.92)}
+#st{position:fixed;left:0;right:0;bottom:0;z-index:60;transform:translateY(115%);transition:transform .4s cubic-bezier(.2,.7,.3,1);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+#st.on{transform:none}
+.ok{display:none}.ok.on{display:block;animation:fade .45s ease both}
+form .f{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
+form label{font-size:13px;opacity:.8;letter-spacing:.04em}
+form input,form select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:8px;background:transparent;transition:border-color .2s,box-shadow .2s}
+form input:focus,form select:focus{outline:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-rv]{opacity:1;transform:none}}
+
+body{background:#fff;color:#0b2a3d;font-family:'Helvetica Neue',Arial,sans-serif;font-size:17px;line-height:1.55}
 .s{background:#ff6f59;color:#fff;font-size:12px;text-align:center;padding:7px;font-weight:600}
-.top{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.top{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:13px 20px;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e3eff5}
 .logo{font-weight:900;font-size:22px;letter-spacing:-.02em;color:#0b6e99}.logo span{color:#ff6f59}
-.lb{font-weight:700;font-size:13px;border:2px solid #0b2a3d;background:#fff;color:#0b2a3d;border-radius:8px;padding:5px 12px;cursor:pointer}
-.hero{background:#0b6e99;color:#fff;padding:44px 20px 70px;position:relative}
-.hero:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:36px;background:radial-gradient(circle at 20px 0,#fff 19px,transparent 20px) 0 0/40px 36px repeat-x}
-h1{font-size:clamp(40px,13vw,66px);font-weight:900;line-height:.98;letter-spacing:-.03em;margin:0 0 14px}h1 em{font-style:normal;color:#ffd166;display:block}
-.hero p{max-width:420px;margin:0 0 22px;font-size:18px;opacity:.95}
-.b{display:inline-block;background:#ff6f59;color:#fff;font-weight:800;padding:14px 22px;border-radius:10px;margin:0 8px 8px 0}
+.lb{font-weight:700;font-size:13px;border:2px solid #0b2a3d;background:#fff;color:#0b2a3d;border-radius:8px;padding:5px 12px;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.lb:hover{background:#0b2a3d;color:#fff}
+.lb:active{transform:scale(.95)}
+.hero{background:#0b6e99;color:#fff;padding:42px 20px 76px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(255,209,102,.18);top:-70px;right:-60px;animation:float 9s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(16px)}}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:34px;background:radial-gradient(circle at 20px 0,#fff 19px,transparent 20px) 0 0/40px 34px repeat-x}
+h1{font-size:clamp(38px,12.5vw,64px);font-weight:900;line-height:.98;letter-spacing:-.03em;margin:0 0 14px;position:relative}h1 em{font-style:normal;color:#ffd166;display:block}
+.hero p{max-width:420px;margin:0 0 22px;font-size:17.5px;opacity:.95;position:relative}
+.b{display:inline-block;background:#ff6f59;color:#fff;font-weight:800;padding:14px 22px;border-radius:10px;margin:0 8px 8px 0;position:relative;transition:transform .18s,box-shadow .18s}
 body.ar .b{margin:0 0 8px 8px}
+.b:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(255,111,89,.35)}
 .b.w{background:#fff;color:#0b6e99}
+.b.w:hover{box-shadow:0 10px 20px rgba(0,0,0,.18)}
 section{padding:34px 20px 0;max-width:700px;margin:0 auto}
-h2{font-size:34px;font-weight:900;letter-spacing:-.02em;margin:0 0 16px}
+h2{font-size:32px;font-weight:900;letter-spacing:-.02em;margin:0 0 4px}
+.sub{color:#5d7d8e;font-weight:600;font-size:14px;margin:0 0 16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.ch{flex:0 0 auto;font-weight:800;font-size:13px;border:2px solid #0b2a3d;background:#fff;color:#0b2a3d;border-radius:99px;padding:8px 16px;cursor:pointer;transition:all .22s}
+.ch:hover{transform:translateY(-2px)}
+.ch.on{background:#0b2a3d;color:#fff}
 .g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.t{border-radius:16px;padding:16px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
-.t:nth-child(1){background:#ffd166}.t:nth-child(2){background:#bfe6f5}.t:nth-child(3){background:#ffc7bd}.t:nth-child(4){background:#c9efd9}
-.t h3{margin:0;font-size:19px;font-weight:800;line-height:1.2}.t p{margin:4px 0 0;font-size:14px;opacity:.8}
+.t{border-radius:16px;padding:16px;min-height:152px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s cubic-bezier(.2,.7,.3,1),box-shadow .25s;cursor:default}
+.t:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 12px 24px rgba(11,42,61,.16)}
+.t.pin{animation:pop .38s cubic-bezier(.2,.9,.3,1.3) both}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(8px)}to{opacity:1;transform:none}}
+.t:nth-child(4n+1){background:#ffd166}.t:nth-child(4n+2){background:#bfe6f5}.t:nth-child(4n+3){background:#ffc7bd}.t:nth-child(4n+4){background:#c9efd9}
+.t h3{margin:0;font-size:18.5px;font-weight:800;line-height:1.2}
+.t p{margin:4px 0 0;font-size:13.5px;opacity:.78}
 .t b{font-weight:900;font-size:18px}
-.info{background:#0b2a3d;color:#fff;border-radius:18px;padding:22px}.info p{margin:4px 0}
-footer{margin-top:40px;background:#f1f7fa;color:#4c6a7a;text-align:center;padding:22px;font-size:12px}
+.ph{height:200px;border-radius:18px;display:flex;align-items:center;justify-content:center;transition:transform .35s}
+.sl:hover .ph{transform:translateY(-3px)}
+.ph0{background:#0b6e99}.ph1{background:#ffd166}.ph2{background:#ffc7bd}
+.ph svg{width:100px;height:100px}
+figcaption{margin:9px 4px 0;font-size:13px;font-weight:700;color:#5d7d8e;text-align:center}
+.arw{background:#fff;border:2px solid #0b2a3d;color:#0b2a3d}
+.arw:hover{background:#0b2a3d;color:#fff}
+.info{background:#0b2a3d;color:#fff;border-radius:18px;padding:22px}
+.info p{margin:4px 0}
+form{background:#f1f7fa;border-radius:18px;padding:20px}
+form input,form select{border:2px solid #d3e5ee;color:#0b2a3d;background:#fff;border-radius:10px}
+form input:focus,form select:focus{border-color:#0b6e99;box-shadow:0 0 0 3px rgba(11,110,153,.14)}
+.fbt{width:100%;background:#ff6f59;color:#fff;border:none;font-weight:900;font-size:16px;padding:15px;border-radius:10px;cursor:pointer;transition:transform .18s,background .2s}
+.fbt:hover{transform:translateY(-2px);background:#f4583f}
+.fine{font-size:12px;color:#6d8899;text-align:center;margin:12px 0 0}
+.ok{background:#fff;border:2px solid #0b6e99;border-radius:14px;padding:16px;margin-top:14px;text-align:center}
+.ok b{color:#0b6e99;font-weight:900}.ok p{font-size:12px;color:#6d8899;margin:6px 0 0}
+#st{background:rgba(11,42,61,.96)}
+#st .sb{display:block;text-align:center;background:#ff6f59;color:#fff;font-weight:900;padding:15px;border-radius:12px}
+footer{margin-top:40px;background:#f1f7fa;color:#4c6a7a;text-align:center;padding:24px;font-size:12px}
 footer a{color:#ff6f59;font-weight:700}
-</style></head><body><div class="s"><span class="en">Sample design. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي. الاسم والقائمة والأسعار من وحي الخيال.</span></div><div class="top"><span class="logo">Mina<span>Grill</span></span><button class="lb" id="lb" type="button">العربية</button></div><div class="hero"><h1><span class="en">Fresh from the sea,<em>fired on the grill.</em></span><span class="ar">طازج من البحر،<em>على نار الشواء.</em></span></h1><p><span class="en">Catch of the day, charcoal grills and bright sides by the water.</span><span class="ar">صيد اليوم ومشاوي الفحم وأطباق منعشة على البحر.</span></p><a class="b" href="#m"><span class="en">Today's menu</span><span class="ar">قائمة اليوم</span></a><a class="b w" href="#v"><span class="en">Book a table</span><span class="ar">احجز طاولة</span></a></div><section id="m"><h2><span class="en">On the grill</span><span class="ar">على الشواء</span></h2><div class="g"><div class="t"><div><h3><span class="en">Charcoal prawns</span><span class="ar">روبيان على الفحم</span></h3><p><span class="en">Garlic, lemon, chilli butter</span><span class="ar">ثوم وليمون وزبدة بالفلفل</span></p></div><b>SAR 56</b></div><div class="t"><div><h3><span class="en">Whole sea bream</span><span class="ar">دنيس مشوي كامل</span></h3><p><span class="en">Rice and green salad</span><span class="ar">أرز وسلطة خضراء</span></p></div><b>SAR 82</b></div><div class="t"><div><h3><span class="en">Fattoush</span><span class="ar">فتوش</span></h3><p><span class="en">Crisp bread, sumac, pomegranate</span><span class="ar">خبز مقرمش وسماق ورمان</span></p></div><b>SAR 28</b></div><div class="t"><div><h3><span class="en">Lemon mint cooler</span><span class="ar">عصير ليمون بالنعناع</span></h3><p><span class="en">Fresh and very cold</span><span class="ar">منعش وبارد جدًا</span></p></div><b>SAR 16</b></div></div></section><section id="v"><div class="info"><h2 style="color:#ffd166"><span class="en">Come hungry</span><span class="ar">تعالَ جائعًا</span></h2><p><span class="en">Open daily 1:00 pm to 1:00 am</span><span class="ar">مفتوح يوميًا من 1 ظ حتى 1 ص</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p></div></section><footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer><script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script></body></html>
+</style></head><body><div class="s"><span class="en">Sample design. Name, menu, photos and prices are made up.</span><span class="ar">تصميم تجريبي. الاسم والقائمة والصور والأسعار من وحي الخيال.</span></div><div class="top"><span class="logo">Mina<span>Grill</span></span><button class="lb" id="lb" type="button">العربية</button></div><div class="hero"><h1><span class="en">Fresh from the sea,<em>fired on the grill.</em></span><span class="ar">طازج من البحر،<em>على نار الشواء.</em></span></h1><p><span class="en">Catch of the day, charcoal grills and bright sides by the water.</span><span class="ar">صيد اليوم ومشاوي الفحم وأطباق منعشة على البحر.</span></p><a class="b" href="#m"><span class="en">Today's menu</span><span class="ar">قائمة اليوم</span></a><a class="b w" href="#r"><span class="en">Book a table</span><span class="ar">احجز طاولة</span></a></div><section id="m"><h2 data-rv><span class="en">On the grill</span><span class="ar">على الشواء</span></h2><p class="sub" data-rv><span class="en">Tap a filter</span><span class="ar">اختر تصنيفًا</span></p><div data-rv><div class="chips"><button class="ch on" data-f="all" type="button"><span class="en">All</span><span class="ar">الكل</span></button><button class="ch" data-f="grill" type="button"><span class="en">From the grill</span><span class="ar">من الشواية</span></button><button class="ch" data-f="side" type="button"><span class="en">Sides</span><span class="ar">أطباق جانبية</span></button><button class="ch" data-f="drink" type="button"><span class="en">Drinks</span><span class="ar">مشروبات</span></button></div></div><div class="g"><div class="t" data-c="grill"><div><h3><span class="en">Charcoal prawns</span><span class="ar">روبيان على الفحم</span></h3><p><span class="en">Garlic, lemon, chilli butter</span><span class="ar">ثوم وليمون وزبدة بالفلفل</span></p></div><b>SAR 56</b></div><div class="t" data-c="grill"><div><h3><span class="en">Whole sea bream</span><span class="ar">دنيس مشوي كامل</span></h3><p><span class="en">Rice and green salad</span><span class="ar">أرز وسلطة خضراء</span></p></div><b>SAR 82</b></div><div class="t" data-c="grill"><div><h3><span class="en">Mixed grill</span><span class="ar">مشاوي مشكلة</span></h3><p><span class="en">Kofta, chicken, lamb chops</span><span class="ar">كفتة ودجاج وريش لحم</span></p></div><b>SAR 94</b></div><div class="t" data-c="side"><div><h3><span class="en">Fattoush</span><span class="ar">فتوش</span></h3><p><span class="en">Crisp bread, sumac, pomegranate</span><span class="ar">خبز مقرمش وسماق ورمان</span></p></div><b>SAR 28</b></div><div class="t" data-c="side"><div><h3><span class="en">Grilled corn</span><span class="ar">ذرة مشوية</span></h3><p><span class="en">Chilli, lime, butter</span><span class="ar">فلفل وليمون وزبدة</span></p></div><b>SAR 18</b></div><div class="t" data-c="drink"><div><h3><span class="en">Lemon mint cooler</span><span class="ar">ليمون بالنعناع</span></h3><p><span class="en">Fresh and very cold</span><span class="ar">منعش وبارد جدًا</span></p></div><b>SAR 16</b></div><div class="t" data-c="drink"><div><h3><span class="en">Tamr hindi</span><span class="ar">تمر هندي</span></h3><p><span class="en">Sweet, sour, over ice</span><span class="ar">حلو وحامض مع الثلج</span></p></div><b>SAR 14</b></div></div></section><section><h2 data-rv><span class="en">At the marina</span><span class="ar">على المرسى</span></h2><p class="sub" data-rv><span class="en">Swipe through</span><span class="ar">مرّر للجانب</span></p><div class="slw" data-slider><div class="trk"><figure class="sl"><div class="ph ph0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 52c14-18 40-18 52 0-12 18-38 18-52 0z" fill="#fff"/><path d="M74 52l12-11v22z" fill="#ffd166"/><circle cx="38" cy="47" r="3.4" fill="#0b2a3d"/><path d="M44 60c6-3 12-3 18 0" stroke="#0b2a3d" stroke-width="2.5" fill="none" opacity=".5"/></svg></div><figcaption><span class="en">Catch of the day</span><span class="ar">صيد اليوم</span></figcaption></figure><figure class="sl"><div class="ph ph1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M18 60h64l-10 16H28z" fill="#0b2a3d"/><path d="M50 18v42" stroke="#0b2a3d" stroke-width="3.5"/><path d="M52 22l24 34H52z" fill="#fff"/><path d="M48 28L28 56h20z" fill="#ffd166"/><path d="M12 82c8-6 14-6 22 0s14 6 22 0 14-6 22 0" stroke="#fff" stroke-width="3" fill="none"/></svg></div><figcaption><span class="en">Boats in at six</span><span class="ar">المراكب تعود السادسة</span></figcaption></figure><figure class="sl"><div class="ph ph2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M34 34h30l-4 40H38z" fill="#fff" opacity=".95"/><circle cx="46" cy="46" r="7" fill="#ffd166"/><circle cx="57" cy="54" r="6" fill="#c9efd9"/><path d="M52 30l4-8 4 8" fill="#ff6f59"/><path d="M38 78h24" stroke="#0b2a3d" stroke-width="3"/></svg></div><figcaption><span class="en">Cold drinks, fresh mint</span><span class="ar">مشروبات باردة ونعناع طازج</span></figcaption></figure></div><div class="nav2"><button class="arw pv" type="button" aria-label="Previous">&#8249;</button><button class="arw nx" type="button" aria-label="Next">&#8250;</button></div></div></section><section><div class="info" data-rv><h2 style="color:#ffd166"><span class="en">Come hungry</span><span class="ar">تعالَ جائعًا</span></h2><p><span class="en">Open daily 1:00 pm to 1:00 am</span><span class="ar">مفتوح يوميًا من 1 ظ حتى 1 ص</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p></div></section><section id="r"><h2 data-rv><span class="en">Book a table</span><span class="ar">احجز طاولة</span></h2><p class="sub" data-rv><span class="en">Demo only, nothing is sent</span><span class="ar">تجريبي فقط، لا يُرسل شيء</span></p><div data-rv><form data-demo><div class="f"><label for="nm"><span class="en">Name</span><span class="ar">الاسم</span></label><input id="nm" type="text" placeholder="Your name" required></div><div class="f"><label for="dt"><span class="en">Date</span><span class="ar">التاريخ</span></label><input id="dt" type="date" placeholder="" required></div><div class="f"><label for="tm"><span class="en">Time</span><span class="ar">الوقت</span></label><select id="tm" required><option>13:00</option><option>15:00</option><option>19:00</option><option>21:00</option><option>23:00</option></select></div><div class="f"><label for="gs"><span class="en">Guests</span><span class="ar">عدد الأشخاص</span></label><select id="gs" required><option>2</option><option>3</option><option>4</option><option>6</option><option>8+</option></select></div><button class="fbt" type="submit"><span class="en">Book a table</span><span class="ar">تأكيد الحجز</span></button><p class="fine"><span class="en">Demo form. No booking is made and nothing is sent.</span><span class="ar">نموذج تجريبي. لا يتم حجز ولا إرسال أي شيء.</span></p><div class="ok"><b><span class="en">See you at the marina.</span><span class="ar">نراك على المرسى.</span></b><p><span class="en">Demo only. Nothing was sent.</span><span class="ar">تجريبي فقط. لم يُرسل شيء.</span></p></div></form></div></section><footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer><div id="st"><a class="sb" href="#r"><span class="en">Book a table</span><span class="ar">احجز طاولة</span></a></div><script>(function(){var d=document,b=d.body,
+lb=d.getElementById('lb');
+if(lb)lb.addEventListener('click',function(){var ar=b.classList.toggle('ar');d.documentElement.lang=ar?'ar':'en';d.documentElement.dir=ar?'rtl':'ltr';lb.textContent=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629';});
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var els=[].slice.call(d.querySelectorAll('[data-rv]'));
+if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.1,rootMargin:'0px 0px -6% 0px'});els.forEach(function(e){io.observe(e);});}
+[].slice.call(d.querySelectorAll('[data-tabs]')).forEach(function(box){
+var bs=[].slice.call(box.querySelectorAll('[data-tab]')),ps=[].slice.call(box.querySelectorAll('[data-pane]'));
+bs.forEach(function(x){x.addEventListener('click',function(){bs.forEach(function(y){y.classList.remove('on');y.setAttribute('aria-selected','false');});x.classList.add('on');x.setAttribute('aria-selected','true');
+ps.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-pane')===x.getAttribute('data-tab'));});});});});
+var rtl=function(){return d.documentElement.dir==='rtl'?-1:1;};
+[].slice.call(d.querySelectorAll('[data-slider]')).forEach(function(sl){
+var tr=sl.querySelector('.trk'),nx=sl.querySelector('.nx'),pv=sl.querySelector('.pv');
+function step(){var c=tr.querySelector('.sl');return c?(c.getBoundingClientRect().width+14)*rtl():0;}
+if(nx)nx.addEventListener('click',function(){tr.scrollBy({left:step(),behavior:'smooth'});});
+if(pv)pv.addEventListener('click',function(){tr.scrollBy({left:-step(),behavior:'smooth'});});});
+[].slice.call(d.querySelectorAll('form[data-demo]')).forEach(function(f){
+f.addEventListener('submit',function(e){e.preventDefault();var ok=f.querySelector('.ok');
+if(ok){ok.classList.add('on');setTimeout(function(){ok.scrollIntoView({behavior:'smooth',block:'center'});},60);}
+[].slice.call(f.querySelectorAll('input,select')).forEach(function(i){if(i.type!=='submit')i.value='';});});});
+var st=d.getElementById('st');
+if(st){var t=function(){st.classList.toggle('on',window.scrollY>430);};t();window.addEventListener('scroll',t,{passive:true});}
+})();</script><script>(function(){var bs=[].slice.call(document.querySelectorAll('[data-f]')),
+ts=[].slice.call(document.querySelectorAll('.t'));
+bs.forEach(function(b){b.addEventListener('click',function(){
+bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var k=b.getAttribute('data-f');
+ts.forEach(function(t){var m=(k==='all'||t.getAttribute('data-c')===k);
+t.style.display=m?'':'none';
+if(m){t.classList.remove('pin');void t.offsetWidth;t.classList.add('pin');}});});});})();</script></body></html>
