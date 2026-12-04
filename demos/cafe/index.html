@@ -93,7 +93,7 @@ if(pv)pv.addEventListener('click',function(){tr.scrollBy({left:-step(),behavior:
 [].slice.call(d.querySelectorAll('form[data-demo]')).forEach(function(f){
 f.addEventListener('submit',function(e){e.preventDefault();var ok=f.querySelector('.ok');
 if(ok){ok.classList.add('on');setTimeout(function(){ok.scrollIntoView({behavior:'smooth',block:'center'});},60);}
-[].slice.call(f.querySelectorAll('input,select')).forEach(function(i){if(i.type!=='submit')i.value='';});});});
+f.reset();});});
 var st=d.getElementById('st');
 if(st){var t=function(){st.classList.toggle('on',window.scrollY>430);};t();window.addEventListener('scroll',t,{passive:true});}
 })();</script></body></html>
