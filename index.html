@@ -71,6 +71,20 @@ footer a{color:var(--gold);text-decoration:none}
 .sticky a{display:block;max-width:520px;margin:0 auto}
 body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
 @media(min-width:760px){.ctas{flex-direction:row;max-width:none}.sticky{display:none}body{padding-bottom:0}.pg{display:grid;grid-template-columns:1fr 1fr;gap:18px}.pg .pcard{margin:0}}
+</style><style>
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1);transition-delay:calc(var(--d,0)*80ms)}
+.rv.in{opacity:1;transform:none}
+.fcard,.pcard,.jcard,.step{transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s}
+.fcard:hover,.pcard:hover,.jcard:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(20,33,61,.16)}
+.step:hover{transform:translateY(-3px)}
+.ico{transition:transform .4s}.fcard:hover .ico{transform:scale(1.12) rotate(-4deg)}
+.btn{transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(184,137,59,.3)}
+.tchip{transition:transform .2s,background .2s}.tchip:hover{transform:translateY(-2px)}
+.hero h1 em{background:linear-gradient(90deg,#b8893b,#e3be7a,#b8893b);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+#sp{position:fixed;top:0;left:0;height:3px;width:100%;background:#b8893b;transform:scaleX(0);transform-origin:0 50%;z-index:99}
+body.ar #sp{transform-origin:100% 50%}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero h1 em{animation:none}*{scroll-behavior:auto!important}}
 </style></head><body>
 <div class="draft"><span class="en">Preview draft: starting prices are placeholders.</span><span class="ar">نسخة للمعاينة: الأسعار المبدئية قابلة للتعديل.</span></div>
 <header><div class="wrap"><span class="logo">Alaa Samir</span><div class="hr"><button class="langbtn" id="lb" type="button">العربية</button><button class="burger" id="bg" type="button" aria-label="Menu">&#9776;</button></div></div>
@@ -92,4 +106,12 @@ body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
 <script>document.getElementById('y').textContent=new Date().getFullYear();
 var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'};
 var m=document.getElementById('mn');document.getElementById('bg').onclick=function(){m.classList.toggle('open')};m.onclick=function(){m.classList.remove('open')};</script>
-</body></html>
+<script>(function(){var d=document,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.documentElement.style.scrollBehavior='smooth';
+var els=[].slice.call(d.querySelectorAll('.stats>div,section h2,section .lead,.fcard,.pcard,.step,.jcard,.note,.cta,.chips'));
+els.forEach(function(e,i){e.classList.add('rv');var p=e.parentNode,k=[].indexOf.call(p.children,e);e.style.setProperty('--d',Math.min(k,4));});
+if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.1,rootMargin:'0px 0px -6% 0px'});els.forEach(function(e){io.observe(e);});}
+var bar=d.createElement('div');bar.id='sp';d.body.appendChild(bar);
+function u(){var h=d.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
+addEventListener('scroll',u,{passive:true});u();})();</script></body></html>
