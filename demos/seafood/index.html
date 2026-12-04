@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mina Grill | Sample website design</title><meta name="robots" content="noindex"><style>
+:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#6b7390}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.draft{background:var(--soft);color:#5a5233;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;text-align:center;padding:8px 16px}
+header{padding:20px 0;border-bottom:1px solid var(--soft)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.mono{font-size:22px;letter-spacing:.14em;color:var(--navy);text-transform:uppercase}
+nav{display:flex;align-items:center;flex-wrap:wrap}
+nav a{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);text-decoration:none;margin-left:16px}
+.langbtn{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;background:transparent;border:1px solid var(--gold);color:var(--navy);padding:5px 12px;margin-left:16px;cursor:pointer;border-radius:999px}
+.hero{background:var(--navy);color:var(--cream);padding:70px 0 60px;text-align:center}
+.kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-weight:400;font-size:clamp(34px,10vw,58px);line-height:1.12;margin:16px 0 8px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.rule{width:64px;height:1px;background:var(--gold);margin:22px auto}.rule.l{margin-left:0}
+.hero p{max-width:520px;margin:0 auto 26px;color:#dcd6c6}
+.btn{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:13px 26px;border:1px solid var(--gold);color:var(--gold);margin:0 6px 10px}
+.btn.fill{background:var(--gold);color:var(--navy)}
+section{padding:52px 0 6px}
+h2{font-weight:400;font-size:29px;color:var(--navy);margin:0 0 6px}h2+.rule{margin:10px 0 22px}
+.item{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--soft);padding:14px 0}
+.item:last-child{border-bottom:1px solid var(--soft)}
+.item h3{font-weight:400;font-size:20px;color:var(--navy);margin:0}
+.item p{margin:2px 0 0;font-size:16px;color:var(--muted)}
+.item b{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600;color:var(--gold);white-space:nowrap;font-size:15px}
+.info{border:1px solid var(--soft);background:#fff;padding:18px 22px}
+.info p{margin:4px 0;font-size:17px}
+footer{margin-top:52px;background:var(--navy);color:#c9c3b3;text-align:center;padding:26px 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+footer a{color:var(--gold);text-decoration:none}
+body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
+body.ar nav a,body.ar .langbtn{margin-left:0;margin-right:16px}
+body.ar .rule.l{margin-right:0;margin-left:auto}
+</style></head><body>
+<div class="draft"><span class="en">Sample design for a business like yours. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي لنشاط مثل نشاطك. الاسم والقائمة والأسعار من وحي الخيال.</span></div>
+<header><div class="wrap"><span class="mono">Mina Grill</span><nav><a href="#menu"><span class="en">Menu</span><span class="ar">القائمة</span></a><a href="#about"><span class="en">About</span><span class="ar">عنّا</span></a><a href="#visit"><span class="en">Visit</span><span class="ar">زورونا</span></a><button class="langbtn" id="lb" type="button">العربية</button></nav></div></header>
+<div class="hero"><div class="wrap"><div class="kicker"><span class="en">Seafood and grill</span><span class="ar">مأكولات بحرية ومشاوي</span></div><h1><span class="en">Fresh from the sea, <em>fired on the grill</em></span><span class="ar">طازج من البحر، <em>على نار الشواء</em></span></h1><div class="rule"></div><p><span class="en">A short menu of the day catch, charcoal grills and bright sides, served by the water.</span><span class="ar">قائمة قصيرة لصيد اليوم ومشاوي الفحم وأطباق جانبية منعشة، بإطلالة بحرية.</span></p>
+<a class="btn fill" href="#menu"><span class="en">See the menu</span><span class="ar">شاهد القائمة</span></a><a class="btn" href="#visit"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div></div>
+<main class="wrap">
+<section id="menu"><h2><span class="en">Menu</span><span class="ar">القائمة</span></h2><div class="rule l"></div><div class="item"><div><h3><span class="en">Charcoal prawns</span><span class="ar">روبيان على الفحم</span></h3><p><span class="en">Garlic, lemon and chilli butter.</span><span class="ar">ثوم وليمون وزبدة بالفلفل.</span></p></div><b>SAR 56</b></div><div class="item"><div><h3><span class="en">Whole sea bream</span><span class="ar">دنيس مشوي كامل</span></h3><p><span class="en">Served with rice and green salad.</span><span class="ar">يقدم مع الأرز وسلطة خضراء.</span></p></div><b>SAR 82</b></div><div class="item"><div><h3><span class="en">Fattoush</span><span class="ar">فتوش</span></h3><p><span class="en">Crisp bread, sumac, pomegranate.</span><span class="ar">خبز مقرمش وسماق ورمان.</span></p></div><b>SAR 28</b></div><div class="item"><div><h3><span class="en">Lemon mint cooler</span><span class="ar">عصير ليمون بالنعناع</span></h3><p><span class="en">Fresh and very cold.</span><span class="ar">منعش وبارد جدًا.</span></p></div><b>SAR 16</b></div></section>
+<section id="about"><h2><span class="en">About</span><span class="ar">عنّا</span></h2><div class="rule l"></div><p><span class="en">A relaxed grill by the sea. This sample shows how a restaurant with a short, changing menu can present it clearly.</span><span class="ar">مطعم مشاوي هادئ على البحر. هذا النموذج يوضح كيف يعرض مطعم قائمته القصيرة المتغيرة بوضوح.</span></p></section>
+<section id="visit"><h2><span class="en">Visit</span><span class="ar">زورونا</span></h2><div class="rule l"></div><div class="info"><p><span class="en">Open daily 1:00 pm to 1:00 am</span><span class="ar">مفتوح يوميًا من 1 ظهرًا حتى 1 صباحًا</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p><p><a class="btn fill" href="#visit" style="margin:8px 0 0"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></p></div></section>
+</main>
+<footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer>
+<script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script>
+</body></html>
