@@ -1,22 +1,108 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dar Al Sufra | Sample website design</title><meta name="robots" content="noindex"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}a{text-decoration:none}
-body{background:#0f2a24;color:#efe3c8;font-family:Georgia,serif;font-size:18px;line-height:1.7}
-.s{background:#091b17;color:#c9a24a;font:12px Arial,sans-serif;text-align:center;padding:7px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid #2b4a42}
-.logo{font-size:21px;letter-spacing:.2em;color:#d9b45a;text-transform:uppercase}
-.lb{font:13px Arial,sans-serif;border:1px solid #d9b45a;background:none;color:#d9b45a;padding:6px 14px;cursor:pointer}
-.hero{text-align:center;padding:56px 22px 40px;background:radial-gradient(circle at 50% 0,#1d4a3f,#0f2a24 70%)}
-.orn{color:#d9b45a;letter-spacing:.6em;font-size:14px}
-h1{font-size:clamp(34px,10vw,54px);font-weight:400;line-height:1.15;margin:16px 0;color:#f6ead0}h1 em{color:#d9b45a}
-.hero p{max-width:440px;margin:0 auto 26px;color:#c9bf9f}
-.b{display:inline-block;background:#d9b45a;color:#0f2a24;font:700 13px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:14px 26px}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dar Al Sufra | Sample website design</title><meta name="robots" content="noindex"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;overflow-x:hidden}
+body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
+a{text-decoration:none;color:inherit}button{font-family:inherit}
+[data-rv]{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.3,1);transition-delay:calc(var(--i,0)*70ms)}
+[data-rv].in{opacity:1;transform:none}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.pane{display:none}.pane.on{display:block;animation:fade .4s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.slw{position:relative}
+.trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+.trk::-webkit-scrollbar{display:none}
+.sl{flex:0 0 82%;scroll-snap-align:center}
+.nav2{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.arw{width:42px;height:42px;border-radius:99px;display:flex;align-items:center;justify-content:center;font-size:18px;cursor:pointer;transition:transform .2s,background .2s}
+.arw:active{transform:scale(.92)}
+#st{position:fixed;left:0;right:0;bottom:0;z-index:60;transform:translateY(115%);transition:transform .4s cubic-bezier(.2,.7,.3,1);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+#st.on{transform:none}
+.ok{display:none}.ok.on{display:block;animation:fade .45s ease both}
+form .f{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}
+form label{font-size:13px;opacity:.8;letter-spacing:.04em}
+form input,form select{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:8px;background:transparent;transition:border-color .2s,box-shadow .2s}
+form input:focus,form select:focus{outline:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-rv]{opacity:1;transform:none}}
+
+body{background:#0f2a24;color:#efe3c8;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.7}
+.s{background:#091b17;color:#c9a24a;font:12px Arial,sans-serif;text-align:center;padding:7px;letter-spacing:.06em}
+.top{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:rgba(9,27,23,.92);backdrop-filter:blur(10px);border-bottom:1px solid #23403a}
+.logo{font-size:18px;letter-spacing:.2em;color:#d9b45a;text-transform:uppercase}
+.lb{font:12px Arial,sans-serif;border:1px solid #d9b45a;background:none;color:#d9b45a;padding:6px 13px;cursor:pointer;letter-spacing:.08em;transition:background .25s,color .25s}
+.lb:hover{background:#d9b45a;color:#0f2a24}
+.hero{text-align:center;padding:50px 22px 40px;background:radial-gradient(circle at 50% -10%,#1d4a3f,#0f2a24 72%);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,rgba(217,180,90,.16),transparent 60%);animation:glow 7s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.6}50%{opacity:1}}
+.orn{color:#d9b45a;letter-spacing:.6em;font-size:13px;position:relative}
+h1{font-size:clamp(32px,9.5vw,52px);font-weight:400;line-height:1.14;margin:16px 0;color:#f6ead0;position:relative}h1 em{color:#d9b45a}
+.hero p{max-width:440px;margin:0 auto 26px;color:#c9bf9f;position:relative}
+.b{display:inline-block;background:#d9b45a;color:#0f2a24;font:700 12.5px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:15px 26px;transition:transform .22s,box-shadow .22s,background .22s;position:relative}
+.b:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,180,90,.28)}
 .b.o{background:none;border:1px solid #d9b45a;color:#d9b45a;margin-top:12px}
-section{padding:44px 22px 0;max-width:640px;margin:0 auto}
-h2{font-size:26px;font-weight:400;text-align:center;color:#d9b45a;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
-.cat{font:12px Arial,sans-serif;letter-spacing:.2em;color:#7fa79a;text-transform:uppercase;border-bottom:1px solid #2b4a42;padding:0 0 6px;margin:22px 0 4px}
-.it{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid #1d3b34}
-.it h3{margin:0;font-size:20px;font-weight:400;color:#f6ead0}.it p{margin:2px 0 0;font-size:15.5px;color:#a9b5a6}
-.it b{font:600 15px Arial,sans-serif;color:#d9b45a;white-space:nowrap}
-.box{border:1px solid #2b4a42;padding:22px;text-align:center;background:#12332c}
-footer{margin-top:46px;background:#091b17;color:#9fb3a8;text-align:center;padding:22px;font:12px Arial,sans-serif;letter-spacing:.1em}
+.b.o:hover{background:rgba(217,180,90,.1);box-shadow:none}
+section{padding:42px 20px 0;max-width:640px;margin:0 auto}
+h2{font-size:23px;font-weight:400;text-align:center;color:#d9b45a;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px}
+.sub{text-align:center;color:#8fa89c;font:12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 20px}
+.chips{display:flex;gap:8px;overflow-x:auto;justify-content:flex-start;padding:0 0 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.ch{flex:0 0 auto;font:11.5px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;border:1px solid #2b4a42;background:none;color:#9fb3a8;padding:9px 15px;cursor:pointer;transition:all .25s}
+.ch:hover{color:#d9b45a;border-color:#d9b45a}
+.ch.on{background:#d9b45a;color:#0f2a24;border-color:#d9b45a}
+.it{display:flex;justify-content:space-between;gap:14px;padding:14px 6px;border-bottom:1px solid #1d3b34;transition:background .25s,padding .25s}
+.it:hover{background:rgba(217,180,90,.06);padding-inline:12px}
+.it.pin{animation:fade .38s ease both}
+.it h3{margin:0;font-size:19px;font-weight:400;color:#f6ead0}
+.it p{margin:2px 0 0;font-size:15px;color:#a9b5a6}
+.it b{font:600 14.5px Arial,sans-serif;color:#d9b45a;white-space:nowrap}
+.box{border:1px solid #2b4a42;padding:24px;text-align:center;background:#12332c;transition:border-color .3s}
+.box:hover{border-color:#d9b45a}
+.ph{height:200px;border:1px solid #2b4a42;display:flex;align-items:center;justify-content:center;transition:border-color .4s,transform .4s}
+.sl:hover .ph{transform:translateY(-3px);border-color:#d9b45a}
+.ph0{background:radial-gradient(circle at 50% 40%,#1b463b,#0d241f)}.ph1{background:radial-gradient(circle at 50% 40%,#224f42,#0d241f)}.ph2{background:radial-gradient(circle at 50% 40%,#1a3f36,#0b201c)}
+.ph svg{width:96px;height:96px}
+figcaption{margin:10px 4px 0;font:11.5px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8fa89c;text-align:center}
+.arw{background:none;border:1px solid #2b4a42;color:#d9b45a}
+.arw:hover{background:#d9b45a;color:#0f2a24;border-color:#d9b45a}
+form{background:#12332c;border:1px solid #2b4a42;padding:22px}
+form input,form select{border:1px solid #2b4a42;color:#f6ead0;background:#0f2a24}
+form select option{background:#0f2a24}
+form input:focus,form select:focus{border-color:#d9b45a;box-shadow:0 0 0 3px rgba(217,180,90,.12)}
+.fbt{width:100%;background:#d9b45a;color:#0f2a24;border:none;font:700 12.5px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:16px;cursor:pointer;transition:background .25s,transform .2s}
+.fbt:hover{background:#e7c66e;transform:translateY(-2px)}
+.fine{font:11.5px Arial,sans-serif;color:#7d968b;text-align:center;margin:12px 0 0;letter-spacing:.04em}
+.ok{background:#0f2a24;border:1px solid #d9b45a;padding:16px;margin-top:14px;text-align:center}
+.ok b{color:#d9b45a;letter-spacing:.1em;text-transform:uppercase;font-size:13px}.ok p{font:12px Arial,sans-serif;color:#9fb3a8;margin:6px 0 0}
+#st{background:rgba(9,27,23,.96);border-top:1px solid #2b4a42}
+#st .sb{display:block;text-align:center;background:#d9b45a;color:#0f2a24;font:700 12.5px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:15px}
+footer{margin-top:44px;background:#091b17;color:#9fb3a8;text-align:center;padding:24px;font:11.5px Arial,sans-serif;letter-spacing:.12em}
 footer a{color:#d9b45a}
-</style></head><body><div class="s"><span class="en">Sample design. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي. الاسم والقائمة والأسعار من وحي الخيال.</span></div><div class="top"><span class="logo">Dar Al Sufra</span><button class="lb" id="lb" type="button">العربية</button></div><div class="hero"><div class="orn">&#9670; &#9670; &#9670;</div><h1><span class="en">Home cooking,<br><em>shared at the table</em></span><span class="ar">طبخ بيتي،<br><em>على مائدة واحدة</em></span></h1><p><span class="en">Slow-cooked classics for family lunches and Friday gatherings.</span><span class="ar">أطباق تقليدية مطهوّة على مهل للغداء العائلي وجمعة الأهل.</span></p><a class="b" href="#m"><span class="en">View menu</span><span class="ar">القائمة</span></a><br><a class="b o" href="#v"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div><section id="m"><h2><span class="en">Menu</span><span class="ar">القائمة</span></h2><div class="cat"><span class="en">Mains</span><span class="ar">أطباق رئيسية</span></div><div class="it"><div><h3><span class="en">Lamb mandi</span><span class="ar">مندي لحم</span></h3><p><span class="en">Tender lamb over smoked spiced rice</span><span class="ar">لحم طري على أرز متبّل مدخّن</span></p></div><b>SAR 68</b></div><div class="it"><div><h3><span class="en">Grilled hammour</span><span class="ar">هامور مشوي</span></h3><p><span class="en">Fresh catch, lemon and herbs</span><span class="ar">صيد طازج بالليمون والأعشاب</span></p></div><b>SAR 74</b></div><div class="cat"><span class="en">Starters</span><span class="ar">مقبلات</span></div><div class="it"><div><h3><span class="en">Mixed mezze</span><span class="ar">مقبلات مشكلة</span></h3><p><span class="en">Hummus, moutabal, tabbouleh, warm bread</span><span class="ar">حمص ومتبل وتبولة وخبز ساخن</span></p></div><b>SAR 42</b></div><div class="cat"><span class="en">Dessert</span><span class="ar">حلويات</span></div><div class="it"><div><h3><span class="en">Umm Ali</span><span class="ar">أم علي</span></h3><p><span class="en">Warm milk pudding, nuts and raisins</span><span class="ar">حلوى الحليب الساخنة بالمكسرات والزبيب</span></p></div><b>SAR 24</b></div></section><section id="v"><h2><span class="en">Visit</span><span class="ar">زورونا</span></h2><div class="box"><p><span class="en">Open daily 12:00 pm to 12:00 am</span><span class="ar">مفتوح يوميًا من 12 ظ حتى 12 ل</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p></div></section><footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer><script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script></body></html>
+</style></head><body><div class="s"><span class="en">Sample design. Name, menu, photos and prices are made up.</span><span class="ar">تصميم تجريبي. الاسم والقائمة والصور والأسعار من وحي الخيال.</span></div><div class="top"><span class="logo">Dar Al Sufra</span><button class="lb" id="lb" type="button">العربية</button></div><div class="hero"><div class="orn">&#9670; &#9670; &#9670;</div><h1><span class="en">Home cooking,<br><em>shared at the table</em></span><span class="ar">طبخ بيتي،<br><em>على مائدة واحدة</em></span></h1><p><span class="en">Slow-cooked classics for family lunches and Friday gatherings, served the way they were meant to be shared.</span><span class="ar">أطباق تقليدية مطهوّة على مهل للغداء العائلي وجمعة الأهل، تُقدّم كما يجب أن تُشارك.</span></p><a class="b" href="#m"><span class="en">View menu</span><span class="ar">القائمة</span></a><br><a class="b o" href="#r"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div><section id="m"><h2 data-rv><span class="en">Menu</span><span class="ar">القائمة</span></h2><p class="sub" data-rv><span class="en">Filter by course</span><span class="ar">اختر الصنف</span></p><div data-rv><div class="chips"><button class="ch on" data-f="all" type="button"><span class="en">All</span><span class="ar">الكل</span></button><button class="ch" data-f="main" type="button"><span class="en">Mains</span><span class="ar">رئيسية</span></button><button class="ch" data-f="start" type="button"><span class="en">Starters</span><span class="ar">مقبلات</span></button><button class="ch" data-f="sweet" type="button"><span class="en">Dessert</span><span class="ar">حلويات</span></button></div></div><div class="it" data-c="main"><div><h3><span class="en">Lamb mandi</span><span class="ar">مندي لحم</span></h3><p><span class="en">Tender lamb over smoked spiced rice</span><span class="ar">لحم طري على أرز متبّل مدخّن</span></p></div><b>SAR 68</b></div><div class="it" data-c="main"><div><h3><span class="en">Grilled hammour</span><span class="ar">هامور مشوي</span></h3><p><span class="en">Fresh catch, lemon and herbs</span><span class="ar">صيد طازج بالليمون والأعشاب</span></p></div><b>SAR 74</b></div><div class="it" data-c="main"><div><h3><span class="en">Chicken kabsa</span><span class="ar">كبسة دجاج</span></h3><p><span class="en">Slow rice, toasted nuts, raisins</span><span class="ar">أرز على مهل ومكسرات محمّصة وزبيب</span></p></div><b>SAR 58</b></div><div class="it" data-c="start"><div><h3><span class="en">Mixed mezze</span><span class="ar">مقبلات مشكلة</span></h3><p><span class="en">Hummus, moutabal, tabbouleh, warm bread</span><span class="ar">حمص ومتبل وتبولة وخبز ساخن</span></p></div><b>SAR 42</b></div><div class="it" data-c="start"><div><h3><span class="en">Cheese sambousek</span><span class="ar">سمبوسك بالجبن</span></h3><p><span class="en">Fried to order, six pieces</span><span class="ar">يُقلى عند الطلب، ست قطع</span></p></div><b>SAR 28</b></div><div class="it" data-c="sweet"><div><h3><span class="en">Umm Ali</span><span class="ar">أم علي</span></h3><p><span class="en">Warm milk pudding, nuts and raisins</span><span class="ar">حلوى الحليب الساخنة بالمكسرات والزبيب</span></p></div><b>SAR 24</b></div><div class="it" data-c="sweet"><div><h3><span class="en">Saffron rice pudding</span><span class="ar">مهلبية بالزعفران</span></h3><p><span class="en">Rose water, pistachio</span><span class="ar">ماء ورد وفستق</span></p></div><b>SAR 22</b></div></section><section><h2 data-rv><span class="en">The house</span><span class="ar">البيت</span></h2><p class="sub" data-rv><span class="en">Swipe through</span><span class="ar">مرّر للجانب</span></p><div class="slw" data-slider><div class="trk"><figure class="sl"><div class="ph ph0"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M34 40c0 16 4 26 16 26s16-10 16-26z" fill="#d9b45a" opacity=".92"/><path d="M34 40h32" stroke="#0f2a24" stroke-width="3"/><path d="M50 40V26M44 30l6-4 6 4" fill="none" stroke="#d9b45a" stroke-width="3" stroke-linecap="round"/><path d="M28 70h44" stroke="#d9b45a" stroke-width="2" opacity=".5"/></svg></div><figcaption><span class="en">The dallah, poured at the table</span><span class="ar">الدلة، تُصبّ على المائدة</span></figcaption></figure><figure class="sl"><div class="ph ph1"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="52" r="26" fill="none" stroke="#d9b45a" stroke-width="2.5"/><circle cx="50" cy="52" r="17" fill="none" stroke="#d9b45a" stroke-width="1.5" opacity=".7"/><path d="M42 52c4-7 12-7 16 0-4 7-12 7-16 0z" fill="#d9b45a"/><path d="M50 22v6M50 76v6" stroke="#d9b45a" stroke-width="2"/></svg></div><figcaption><span class="en">Shared plates, family style</span><span class="ar">أطباق تُشارك على طريقة الأهل</span></figcaption></figure><figure class="sl"><div class="ph ph2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 22v6" stroke="#d9b45a" stroke-width="2.5"/><path d="M36 32h28l-4 8H40z" fill="#d9b45a"/><path d="M40 40h20v26H40z" fill="#d9b45a" opacity=".85"/><path d="M46 44v18M54 44v18" stroke="#0f2a24" stroke-width="2"/><path d="M44 66h12l-6 10z" fill="#d9b45a"/><circle cx="50" cy="53" r="4" fill="#fff4cf"/></svg></div><figcaption><span class="en">Evenings in the courtyard</span><span class="ar">أمسيات في الحوش</span></figcaption></figure></div><div class="nav2"><button class="arw pv" type="button" aria-label="Previous">&#8249;</button><button class="arw nx" type="button" aria-label="Next">&#8250;</button></div></div></section><section><div class="box" data-rv><h2><span class="en">Since 1998</span><span class="ar">منذ ١٩٩٨</span></h2><p><span class="en">Two generations, one kitchen. Everything is cooked the morning it is served, and the recipes have not changed.</span><span class="ar">جيلان ومطبخ واحد. كل شيء يُطبخ صباح يوم تقديمه، والوصفات لم تتغيّر.</span></p></div></section><section id="r"><h2 data-rv><span class="en">Reserve</span><span class="ar">احجز</span></h2><p class="sub" data-rv><span class="en">Tables for two to ten</span><span class="ar">طاولات من شخصين إلى عشرة</span></p><div data-rv><form data-demo><div class="f"><label for="nm"><span class="en">Name</span><span class="ar">الاسم</span></label><input id="nm" type="text" placeholder="Your name" required></div><div class="f"><label for="dt"><span class="en">Date</span><span class="ar">التاريخ</span></label><input id="dt" type="date" placeholder="" required></div><div class="f"><label for="tm"><span class="en">Time</span><span class="ar">الوقت</span></label><select id="tm" required><option>12:30</option><option>14:00</option><option>20:00</option><option>21:30</option><option>23:00</option></select></div><div class="f"><label for="gs"><span class="en">Guests</span><span class="ar">عدد الأشخاص</span></label><select id="gs" required><option>2</option><option>4</option><option>6</option><option>8</option><option>10+</option></select></div><div class="f"><label for="oc"><span class="en">Occasion</span><span class="ar">المناسبة</span></label><select id="oc" required><option>Family lunch</option><option>Birthday</option><option>Business</option><option>Other</option></select></div><button class="fbt" type="submit"><span class="en">Reserve a table</span><span class="ar">تأكيد الحجز</span></button><p class="fine"><span class="en">Demo form. No booking is made and nothing is sent.</span><span class="ar">نموذج تجريبي. لا يتم حجز ولا إرسال أي شيء.</span></p><div class="ok"><b><span class="en">Your table is noted.</span><span class="ar">تم تسجيل طاولتك.</span></b><p><span class="en">Demo only. Nothing was sent.</span><span class="ar">تجريبي فقط. لم يُرسل شيء.</span></p></div></form></div><div class="box" data-rv style="--i:1;margin-top:16px"><h2 style="font-size:17px"><span class="en">Visit</span><span class="ar">زورونا</span></h2><p><span class="en">Open daily 12:00 pm to 12:00 am</span><span class="ar">مفتوح يوميًا من 12 ظ حتى 12 ل</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p></div></section><footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer><div id="st"><a class="sb" href="#r"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div><script>(function(){var d=document,b=d.body,
+lb=d.getElementById('lb');
+if(lb)lb.addEventListener('click',function(){var ar=b.classList.toggle('ar');d.documentElement.lang=ar?'ar':'en';d.documentElement.dir=ar?'rtl':'ltr';lb.textContent=ar?'English':'\u0627\u0644\u0639\u0631\u0628\u064a\u0629';});
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var els=[].slice.call(d.querySelectorAll('[data-rv]'));
+if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.1,rootMargin:'0px 0px -6% 0px'});els.forEach(function(e){io.observe(e);});}
+[].slice.call(d.querySelectorAll('[data-tabs]')).forEach(function(box){
+var bs=[].slice.call(box.querySelectorAll('[data-tab]')),ps=[].slice.call(box.querySelectorAll('[data-pane]'));
+bs.forEach(function(x){x.addEventListener('click',function(){bs.forEach(function(y){y.classList.remove('on');y.setAttribute('aria-selected','false');});x.classList.add('on');x.setAttribute('aria-selected','true');
+ps.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-pane')===x.getAttribute('data-tab'));});});});});
+var rtl=function(){return d.documentElement.dir==='rtl'?-1:1;};
+[].slice.call(d.querySelectorAll('[data-slider]')).forEach(function(sl){
+var tr=sl.querySelector('.trk'),nx=sl.querySelector('.nx'),pv=sl.querySelector('.pv');
+function step(){var c=tr.querySelector('.sl');return c?(c.getBoundingClientRect().width+14)*rtl():0;}
+if(nx)nx.addEventListener('click',function(){tr.scrollBy({left:step(),behavior:'smooth'});});
+if(pv)pv.addEventListener('click',function(){tr.scrollBy({left:-step(),behavior:'smooth'});});});
+[].slice.call(d.querySelectorAll('form[data-demo]')).forEach(function(f){
+f.addEventListener('submit',function(e){e.preventDefault();var ok=f.querySelector('.ok');
+if(ok){ok.classList.add('on');setTimeout(function(){ok.scrollIntoView({behavior:'smooth',block:'center'});},60);}
+[].slice.call(f.querySelectorAll('input,select')).forEach(function(i){if(i.type!=='submit')i.value='';});});});
+var st=d.getElementById('st');
+if(st){var t=function(){st.classList.toggle('on',window.scrollY>430);};t();window.addEventListener('scroll',t,{passive:true});}
+})();</script><script>(function(){var bs=[].slice.call(document.querySelectorAll('[data-f]')),
+its=[].slice.call(document.querySelectorAll('.it'));
+bs.forEach(function(b){b.addEventListener('click',function(){
+bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var k=b.getAttribute('data-f');
+its.forEach(function(it){var m=(k==='all'||it.getAttribute('data-c')===k);
+it.style.display=m?'':'none';
+if(m){it.classList.remove('pin');void it.offsetWidth;it.classList.add('pin');}});});});})();</script></body></html>
