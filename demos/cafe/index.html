@@ -1,48 +1,24 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Qahwa House | Sample website design</title><meta name="robots" content="noindex"><style>
-:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#6b7390}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--text);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.75}
-.wrap{max-width:760px;margin:0 auto;padding:0 24px}
-.draft{background:var(--soft);color:#5a5233;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;text-align:center;padding:8px 16px}
-header{padding:20px 0;border-bottom:1px solid var(--soft)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
-.mono{font-size:22px;letter-spacing:.14em;color:var(--navy);text-transform:uppercase}
-nav{display:flex;align-items:center;flex-wrap:wrap}
-nav a{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);text-decoration:none;margin-left:16px}
-.langbtn{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;background:transparent;border:1px solid var(--gold);color:var(--navy);padding:5px 12px;margin-left:16px;cursor:pointer;border-radius:999px}
-.hero{background:var(--navy);color:var(--cream);padding:70px 0 60px;text-align:center}
-.kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-.hero h1{font-weight:400;font-size:clamp(34px,10vw,58px);line-height:1.12;margin:16px 0 8px}
-.hero h1 em{color:var(--gold);font-style:italic}
-.rule{width:64px;height:1px;background:var(--gold);margin:22px auto}.rule.l{margin-left:0}
-.hero p{max-width:520px;margin:0 auto 26px;color:#dcd6c6}
-.btn{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:13px 26px;border:1px solid var(--gold);color:var(--gold);margin:0 6px 10px}
-.btn.fill{background:var(--gold);color:var(--navy)}
-section{padding:52px 0 6px}
-h2{font-weight:400;font-size:29px;color:var(--navy);margin:0 0 6px}h2+.rule{margin:10px 0 22px}
-.item{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--soft);padding:14px 0}
-.item:last-child{border-bottom:1px solid var(--soft)}
-.item h3{font-weight:400;font-size:20px;color:var(--navy);margin:0}
-.item p{margin:2px 0 0;font-size:16px;color:var(--muted)}
-.item b{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600;color:var(--gold);white-space:nowrap;font-size:15px}
-.info{border:1px solid var(--soft);background:#fff;padding:18px 22px}
-.info p{margin:4px 0;font-size:17px}
-footer{margin-top:52px;background:var(--navy);color:#c9c3b3;text-align:center;padding:26px 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
-footer a{color:var(--gold);text-decoration:none}
-body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}
-body.ar nav a,body.ar .langbtn{margin-left:0;margin-right:16px}
-body.ar .rule.l{margin-right:0;margin-left:auto}
-</style></head><body>
-<div class="draft"><span class="en">Sample design for a business like yours. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي لنشاط مثل نشاطك. الاسم والقائمة والأسعار من وحي الخيال.</span></div>
-<header><div class="wrap"><span class="mono">Qahwa House</span><nav><a href="#menu"><span class="en">Menu</span><span class="ar">القائمة</span></a><a href="#about"><span class="en">About</span><span class="ar">عنّا</span></a><a href="#visit"><span class="en">Visit</span><span class="ar">زورونا</span></a><button class="langbtn" id="lb" type="button">العربية</button></nav></div></header>
-<div class="hero"><div class="wrap"><div class="kicker"><span class="en">Specialty coffee</span><span class="ar">قهوة مختصة</span></div><h1><span class="en">Slow mornings, <em>good coffee</em></span><span class="ar">صباحات هادئة، <em>وقهوة طيبة</em></span></h1><div class="rule"></div><p><span class="en">Freshly roasted beans, warm pastries and a quiet corner to start your day.</span><span class="ar">حبوب محمصة طازجة، ومعجنات دافئة، وركن هادئ لتبدأ يومك.</span></p>
-<a class="btn fill" href="#menu"><span class="en">See the menu</span><span class="ar">شاهد القائمة</span></a><a class="btn" href="#visit"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></div></div>
-<main class="wrap">
-<section id="menu"><h2><span class="en">Menu</span><span class="ar">القائمة</span></h2><div class="rule l"></div><div class="item"><div><h3><span class="en">Cardamom latte</span><span class="ar">لاتيه بالهيل</span></h3><p><span class="en">Espresso, steamed milk and fresh cardamom.</span><span class="ar">إسبريسو وحليب مبخّر وهيل طازج.</span></p></div><b>SAR 22</b></div><div class="item"><div><h3><span class="en">V60 pour over</span><span class="ar">في60 مقطّرة</span></h3><p><span class="en">Single-origin beans, brewed to order.</span><span class="ar">حبوب من مصدر واحد، تُحضّر عند الطلب.</span></p></div><b>SAR 26</b></div><div class="item"><div><h3><span class="en">Date and tahini cake</span><span class="ar">كيك التمر والطحينة</span></h3><p><span class="en">Baked every morning.</span><span class="ar">يُخبز كل صباح.</span></p></div><b>SAR 18</b></div><div class="item"><div><h3><span class="en">Saffron milk tea</span><span class="ar">شاي الحليب بالزعفران</span></h3><p><span class="en">Warm, floral and lightly sweet.</span><span class="ar">دافئ وعطري وحلاوته خفيفة.</span></p></div><b>SAR 20</b></div></section>
-<section id="about"><h2><span class="en">About</span><span class="ar">عنّا</span></h2><div class="rule l"></div><p><span class="en">A small neighbourhood cafe built around one idea: good coffee, no rush. This page shows how a cafe can look online: menu, hours and a way to reach you.</span><span class="ar">مقهى صغير في الحي بفكرة واحدة: قهوة طيبة دون استعجال. هذه الصفحة تُري كيف يظهر المقهى على الإنترنت: القائمة والمواعيد وطريقة الوصول إليكم.</span></p></section>
-<section id="visit"><h2><span class="en">Visit</span><span class="ar">زورونا</span></h2><div class="rule l"></div><div class="info"><p><span class="en">Open daily 7:00 am to 11:00 pm</span><span class="ar">مفتوح يوميًا من 7 صباحًا حتى 11 مساءً</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p><p><a class="btn fill" href="#visit" style="margin:8px 0 0"><span class="en">Reserve a table</span><span class="ar">احجز طاولة</span></a></p></div></section>
-</main>
-<footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer>
-<script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script>
-</body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Qahwa House | Sample website design</title><meta name="robots" content="noindex"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0}body:not(.ar) .ar{display:none}body.ar .en{display:none}body.ar{direction:rtl}a{text-decoration:none}
+body{background:#f4ebe0;color:#3b2a20;font-family:Georgia,serif;font-size:18px;line-height:1.7}
+.s{background:#3b2a20;color:#f4ebe0;font:12px Arial,sans-serif;text-align:center;padding:7px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px}
+.logo{font-size:24px;font-style:italic;color:#7a3e22}
+.lb{font:13px Arial,sans-serif;border:1px solid #7a3e22;background:none;color:#7a3e22;border-radius:99px;padding:6px 14px;cursor:pointer}
+.hero{text-align:center;padding:30px 22px 10px}
+.arch{width:240px;height:290px;margin:0 auto 22px;border-radius:120px 120px 16px 16px;background:linear-gradient(160deg,#c8714a,#7a3e22);display:flex;align-items:center;justify-content:center;color:#f4ebe0;font-size:74px;box-shadow:0 14px 30px rgba(122,62,34,.28)}
+h1{font-size:clamp(34px,10vw,52px);line-height:1.1;margin:0 0 10px;color:#3b2a20;font-weight:400}h1 em{color:#c8714a}
+.hero p{max-width:420px;margin:0 auto 22px;color:#6b5547}
+.b{display:inline-block;background:#c8714a;color:#fff;font:600 15px Arial,sans-serif;padding:14px 28px;border-radius:99px}
+.b.o{background:none;border:1.5px solid #7a3e22;color:#7a3e22;margin-inline-start:8px}
+section{padding:46px 22px 0;max-width:620px;margin:0 auto}
+h2{font-size:30px;font-weight:400;text-align:center;color:#7a3e22;margin:0 0 4px}
+.o2{text-align:center;color:#c8714a;margin-bottom:22px;letter-spacing:.5em}
+.row{display:flex;align-items:baseline;gap:8px;margin:14px 0}
+.row h3{margin:0;font-size:20px;font-weight:400;white-space:nowrap}
+.row i{flex:1;border-bottom:2px dotted #cdb8a3}
+.row b{font:600 15px Arial,sans-serif;color:#7a3e22}
+.d{margin:-8px 0 0;color:#8a7466;font-size:15.5px}
+.card{background:#fff;border-radius:22px;padding:22px;text-align:center;box-shadow:0 6px 20px rgba(59,42,32,.07)}
+footer{margin-top:48px;background:#3b2a20;color:#e4d4c3;text-align:center;padding:22px;font:12px Arial,sans-serif;letter-spacing:.1em}
+footer a{color:#e9a27f}
+</style></head><body><div class="s"><span class="en">Sample design. Name, menu and prices are made up.</span><span class="ar">تصميم تجريبي. الاسم والقائمة والأسعار من وحي الخيال.</span></div><div class="top"><span class="logo">Qahwa House</span><button class="lb" id="lb" type="button">العربية</button></div><div class="hero"><div class="arch">&#9749;</div><h1><span class="en">Slow mornings,<br><em>good coffee</em></span><span class="ar">صباحات هادئة،<br><em>وقهوة طيبة</em></span></h1><p><span class="en">Fresh beans, warm pastries, a quiet corner.</span><span class="ar">حبوب طازجة، ومعجنات دافئة، وركن هادئ.</span></p><a class="b" href="#m"><span class="en">See the menu</span><span class="ar">شاهد القائمة</span></a><a class="b o" href="#v"><span class="en">Visit us</span><span class="ar">زورونا</span></a></div><section id="m"><h2><span class="en">Our menu</span><span class="ar">قائمتنا</span></h2><div class="o2">&#10086;</div><div class="row"><h3><span class="en">Cardamom latte</span><span class="ar">لاتيه بالهيل</span></h3><i></i><b>SAR 22</b></div><p class="d"><span class="en">Espresso, steamed milk, fresh cardamom</span><span class="ar">إسبريسو وحليب مبخّر وهيل طازج</span></p><div class="row"><h3><span class="en">V60 pour over</span><span class="ar">في60 مقطّرة</span></h3><i></i><b>SAR 26</b></div><p class="d"><span class="en">Single-origin, brewed to order</span><span class="ar">حبوب من مصدر واحد، تُحضّر عند الطلب</span></p><div class="row"><h3><span class="en">Date and tahini cake</span><span class="ar">كيك التمر والطحينة</span></h3><i></i><b>SAR 18</b></div><p class="d"><span class="en">Baked every morning</span><span class="ar">يُخبز كل صباح</span></p><div class="row"><h3><span class="en">Saffron milk tea</span><span class="ar">شاي الحليب بالزعفران</span></h3><i></i><b>SAR 20</b></div><p class="d"><span class="en">Warm, floral, lightly sweet</span><span class="ar">دافئ وعطري وحلاوته خفيفة</span></p></section><section><div class="card"><h2><span class="en">Our story</span><span class="ar">حكايتنا</span></h2><p><span class="en">A small neighbourhood cafe built around one idea: good coffee, no rush.</span><span class="ar">مقهى صغير في الحي بفكرة واحدة: قهوة طيبة دون استعجال.</span></p></div></section><section id="v"><h2><span class="en">Visit</span><span class="ar">زورونا</span></h2><div class="o2">&#10086;</div><div class="card"><p><span class="en">Open daily 7:00 am to 11:00 pm</span><span class="ar">مفتوح يوميًا من 7 ص حتى 11 م</span></p><p><span class="en">Your address here</span><span class="ar">عنوانكم هنا</span></p></div></section><footer><span class="en">Sample design by Alaa Samir</span><span class="ar">تصميم تجريبي من علاء سمير</span> &middot; <a href="/services/"><span class="en">Back to services</span><span class="ar">العودة للخدمات</span></a></footer><script>var b=document.getElementById('lb');b.onclick=function(){var ar=document.body.classList.toggle('ar');document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';b.textContent=ar?'English':'العربية'}</script></body></html>
