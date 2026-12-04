@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Websites for small businesses | Alaa Samir</title>
+<meta name="description" content="Landing pages, company websites, and site fixes for small businesses. Clear scope, clear price, mobile-first.">
+<style>
+:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#6b7390}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+.sans{font-family:"Helvetica Neue",Arial,sans-serif}
+header{padding:22px 0;border-bottom:1px solid var(--soft)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.mono{font-size:22px;letter-spacing:.14em;color:var(--navy);text-transform:uppercase}
+nav{display:flex;align-items:center;flex-wrap:wrap}
+nav a{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);text-decoration:none;margin-left:16px}
+nav a:hover{color:var(--gold)}
+.langbtn{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.08em;background:transparent;border:1px solid var(--gold);color:var(--navy);padding:5px 12px;margin-left:16px;cursor:pointer;border-radius:999px}
+.draft{background:var(--soft);color:#5a5233;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.04em;text-align:center;padding:8px 16px}
+.hero{background:var(--navy);color:var(--cream);padding:64px 0 56px;text-align:center}
+.hero .kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-weight:400;font-size:clamp(32px,9vw,54px);line-height:1.15;margin:16px 0 8px}
+.hero h1 em{color:var(--gold);font-style:italic}
+.rule{width:64px;height:1px;background:var(--gold);margin:22px auto}
+.hero p{max-width:520px;margin:0 auto 26px;color:#dcd6c6;font-size:18px}
+.btn{display:inline-block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:13px 26px;border:1px solid var(--gold);color:var(--gold);margin:0 6px 10px}
+.btn.fill{background:var(--gold);color:var(--navy)}
+section{padding:52px 0 6px}
+h2{font-weight:400;font-size:29px;color:var(--navy);margin:0 0 6px}
+h2 + .rule{margin:10px 0 22px}
+.rule.l{margin-left:0}
+.card{border:1px solid var(--soft);background:#fff;padding:20px 22px;margin:0 0 16px}
+.card h3{font-weight:400;font-size:21px;color:var(--navy);margin:0 0 4px}
+.card h3 span{color:var(--gold);font-style:italic;font-size:16px;margin-right:8px}
+.card p{margin:4px 0}
+.card small{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.price{font-family:"Helvetica Neue",Arial,sans-serif;font-size:14px;letter-spacing:.06em;color:var(--navy);border-top:1px solid var(--soft);margin-top:14px;padding-top:12px}
+.price b{color:var(--gold);font-weight:600;letter-spacing:.02em}
+.price em{font-style:normal;color:var(--muted);font-size:12px;display:block;margin-top:2px}
+.inc{font-size:16px;margin:8px 0 0;padding-left:0;list-style:none}
+.inc li{padding-left:18px;position:relative;margin:2px 0}
+.inc li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;border-top:1px solid var(--soft);padding:14px 0 14px 44px;position:relative}
+.steps li:last-child{border-bottom:1px solid var(--soft)}
+.steps li::before{content:counter(s,upper-roman) ".";position:absolute;left:0;top:14px;color:var(--gold);font-style:italic}
+.steps b{color:var(--navy);font-weight:400;font-size:19px}
+.steps p{margin:2px 0 0}
+.note{font-size:15px;color:var(--muted);margin-top:12px}
+.contactbox{border:1px dashed var(--gold);padding:20px 22px;margin:6px 0 0;text-align:center}
+.contactbox p{margin:0 0 4px}
+.contactbox .ph{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.06em;color:var(--muted)}
+footer{margin-top:52px;background:var(--navy);color:#c9c3b3;text-align:center;padding:28px 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+footer a{color:var(--gold);text-decoration:none}
+.en,.ar{}
+body.ar .en{display:none}
+body:not(.ar) .ar{display:none}
+body.ar{direction:rtl}
+body.ar .rule.l{margin-right:0;margin-left:auto}
+body.ar nav a,body.ar .langbtn{margin-left:0;margin-right:16px}
+body.ar .inc li{padding-left:0;padding-right:18px}
+body.ar .inc li::before{left:auto;right:0}
+body.ar .steps li{padding-left:0;padding-right:44px}
+body.ar .steps li::before{left:auto;right:0}
+body.ar .card h3 span{margin-right:0;margin-left:8px}
+body.ar .hero{text-align:center}
+body.ar .hero p{margin-left:auto;margin-right:auto}
+</style>
+</head>
+<body>
+<!-- DRAFT PREVIEW. Remove the .draft strip and replace the price + contact placeholders before launch. -->
+<div class="draft"><span class="en">Preview draft: starting prices are placeholders.</span><span class="ar">نسخة للمعاينة: الأسعار المبدئية قابلة للتعديل.</span></div>
+<header><div class="wrap"><span class="mono">Alaa Samir</span><nav>
+<a href="#services"><span class="en">Services</span><span class="ar">الخدمات</span></a>
+<a href="#packages"><span class="en">Packages</span><span class="ar">الباقات</span></a>
+<a href="#process"><span class="en">How I work</span><span class="ar">طريقة العمل</span></a>
+<a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+<a href="/"><span class="en">Portfolio</span><span class="ar">أعمالي</span></a>
+<button class="langbtn" id="langBtn" type="button">العربية</button>
+</nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div class="kicker"><span class="en">Websites for small businesses</span><span class="ar">مواقع للشركات الصغيرة</span></div>
+<h1><span class="en">A clean website for <em>your business</em></span><span class="ar">موقع أنيق <em>لعملك</em></span></h1>
+<div class="rule"></div>
+<p><span class="en">I design and build fast, mobile-first websites for small businesses. Fixed scope, clear price, delivered on time.</span><span class="ar">أصمم وأبني مواقع سريعة تعمل بسلاسة على الهاتف للشركات الصغيرة. نطاق عمل واضح، سعر واضح، وتسليم في الوقت المحدد.</span></p>
+<a class="btn fill" href="#packages"><span class="en">See packages</span><span class="ar">شاهد الباقات</span></a><a class="btn" href="https://wa.me/201202744917"><span class="en">WhatsApp me</span><span class="ar">راسلني على واتساب</span></a>
+</div></div>
+
+<main class="wrap">
+<section id="services"><h2><span class="en">Services</span><span class="ar">الخدمات</span></h2><div class="rule l"></div>
+<div class="card"><h3><span>I.</span><span class="en">Landing page</span><span class="ar">صفحة هبوط</span></h3>
+<p><span class="en">One focused page for a product, a service or an offer. Built to turn visitors into enquiries or orders.</span><span class="ar">صفحة واحدة مركّزة لمنتج أو خدمة أو عرض. مصممة لتحويل الزائر إلى استفسار أو طلب.</span></p></div>
+<div class="card"><h3><span>II.</span><span class="en">Company website</span><span class="ar">موقع شركة</span></h3>
+<p><span class="en">A small multi-page site: home, about, services, gallery, contact. The online front door for your business.</span><span class="ar">موقع صغير متعدد الصفحات: الرئيسية، من نحن، الخدمات، معرض الأعمال، التواصل. الواجهة الرقمية لنشاطك.</span></p></div>
+<div class="card"><h3><span>III.</span><span class="en">Fix or improve a site</span><span class="ar">إصلاح أو تحسين موقع</span></h3>
+<p><span class="en">Slow, broken on mobile, or out of date? I fix the layout, speed and basics so the site works on a phone.</span><span class="ar">الموقع بطيء أو لا يظهر جيدًا على الهاتف أو قديم؟ أصلح التصميم والسرعة والأساسيات ليعمل على الهاتف.</span></p></div>
+</section>
+
+<section id="packages"><h2><span class="en">Packages</span><span class="ar">الباقات</span></h2><div class="rule l"></div>
+<div class="card">
+<h3><span>I.</span><span class="en">Landing page</span><span class="ar">صفحة هبوط</span></h3>
+<p><span class="en">One page, designed and built for your business.</span><span class="ar">صفحة واحدة مصممة ومبنية لعملك.</span></p>
+<ul class="inc">
+<li><span class="en">Up to 6 sections</span><span class="ar">حتى 6 أقسام</span></li>
+<li><span class="en">Mobile and tablet layout</span><span class="ar">تصميم للهاتف والتابلت</span></li>
+<li><span class="en">Contact form or WhatsApp button</span><span class="ar">نموذج تواصل أو زر واتساب</span></li>
+<li><span class="en">Basic SEO and speed setup</span><span class="ar">إعداد أساسي للسيو والسرعة</span></li>
+<li><span class="en">Two rounds of revisions</span><span class="ar">جولتان من التعديلات</span></li>
+</ul>
+<div class="price"><!-- EDIT PRICE --><span class="en">Starting at <b>$400</b></span><span class="ar">تبدأ من <b>400 دولار</b></span><em><span class="en">Placeholder price, editable</span><span class="ar">سعر مبدئي قابل للتعديل</span></em></div>
+</div>
+<div class="card">
+<h3><span>II.</span><span class="en">Company website</span><span class="ar">موقع شركة</span></h3>
+<p><span class="en">A complete small site for a business that needs to be found.</span><span class="ar">موقع صغير كامل لنشاط يحتاج أن يجده عملاؤه.</span></p>
+<ul class="inc">
+<li><span class="en">Up to 5 pages</span><span class="ar">حتى 5 صفحات</span></li>
+<li><span class="en">Everything in the landing page package</span><span class="ar">كل ما في باقة صفحة الهبوط</span></li>
+<li><span class="en">Gallery or menu section</span><span class="ar">قسم معرض أعمال أو قائمة</span></li>
+<li><span class="en">Google Maps and social links</span><span class="ar">خرائط جوجل وروابط التواصل</span></li>
+<li><span class="en">Three rounds of revisions</span><span class="ar">ثلاث جولات من التعديلات</span></li>
+</ul>
+<div class="price"><!-- EDIT PRICE --><span class="en">Starting at <b>$600</b></span><span class="ar">تبدأ من <b>600 دولار</b></span><em><span class="en">Placeholder price, editable</span><span class="ar">سعر مبدئي قابل للتعديل</span></em></div>
+</div>
+<p class="note"><span class="en">Prices are starting points in USD. The final quote follows a short call about what your business needs.</span><span class="ar">الأسعار نقطة بداية بالدولار. العرض النهائي بعد مكالمة قصيرة عن احتياجات نشاطك.</span></p>
+</section>
+
+<section id="process"><h2><span class="en">How I work</span><span class="ar">طريقة العمل</span></h2><div class="rule l"></div>
+<ol class="steps">
+<li><b><span class="en">A short call</span><span class="ar">مكالمة قصيرة</span></b><p><span class="en">We talk about your business, your customers and what the site has to do.</span><span class="ar">نتحدث عن نشاطك وعملائك والمطلوب من الموقع.</span></p></li>
+<li><b><span class="en">Fixed quote and scope</span><span class="ar">عرض سعر ونطاق واضح</span></b><p><span class="en">You get one price and a written list of what is included, before any work starts.</span><span class="ar">تحصل على سعر واحد وقائمة مكتوبة بما يشمله العمل، قبل البدء.</span></p></li>
+<li><b><span class="en">25-50% upfront</span><span class="ar">دفعة مقدمة 25-50%</span></b><p><span class="en">A deposit reserves your slot. The rest is due when the site is delivered.</span><span class="ar">الدفعة المقدمة تحجز موعدك، والباقي عند تسليم الموقع.</span></p></li>
+<li><b><span class="en">Build, review, hand over</span><span class="ar">تنفيذ ومراجعة وتسليم</span></b><p><span class="en">I build it, you review it, we refine it. Then the site and its files are yours.</span><span class="ar">أبني الموقع، تراجعه، نعدّله معًا، ثم يصبح الموقع وملفاته ملكك.</span></p></li>
+</ol>
+</section>
+
+<section id="contact"><h2><span class="en">Contact</span><span class="ar">تواصل</span></h2><div class="rule l"></div>
+<div class="contactbox">
+<p><span class="en">Tell me about your business and I will send a quote.</span><span class="ar">أخبرني عن نشاطك وسأرسل لك عرض سعر.</span></p>
+<p><a class="btn fill" href="https://wa.me/201202744917">WhatsApp +20 120 274 4917</a><a class="btn" href="mailto:ahmedalaasamir831@gmail.com?subject=Website%20enquiry">Email</a></p><p class="ph"><span class="en">WhatsApp +20 120 274 4917 &middot; ahmedalaasamir831@gmail.com</span><span class="ar">واتساب 4917 274 120 20+ &middot; ahmedalaasamir831@gmail.com</span></p>
+</div>
+<p class="note"><span class="en">You can also see my work at <a href="/" style="color:var(--gold)">ahmedalaasamir831-cell.github.io</a>.</span><span class="ar">يمكنك أيضًا مشاهدة أعمالي على <a href="/" style="color:var(--gold)">ahmedalaasamir831-cell.github.io</a>.</span></p>
+</section>
+</main>
+<footer>&copy; <span id="y"></span> Alaa Samir &middot; <a href="/">Portfolio</a></footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var b=document.getElementById('langBtn');
+b.onclick=function(){
+  var ar=document.body.classList.toggle('ar');
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  b.textContent=ar?'English':'العربية';
+};
+</script>
+</body></html>
