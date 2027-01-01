@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Websites for small businesses | Alaa Samir</title>
+<title>Websites for small businesses | Alaa Samir</title><link rel="canonical" href="https://ahmedalaasamir831-cell.github.io/services/"><meta property="og:type" content="website"><meta property="og:site_name" content="Alaa Samir"><meta property="og:title" content="Websites for small businesses | Alaa Samir"><meta property="og:description" content="Landing pages, company websites, and site fixes for small businesses. Clear scope, clear price, mobile-first."><meta property="og:url" content="https://ahmedalaasamir831-cell.github.io/services/"><meta property="og:image" content="https://ahmedalaasamir831-cell.github.io/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en"><meta property="og:locale:alternate" content="ar"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%2314213d'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Georgia,serif'%20font-size='19'%20fill='%23b8893b'%20text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Landing pages, company websites, and site fixes for small businesses. Clear scope, clear price, mobile-first.">
 <style>
-:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#6b7390}
+:root{--cream:#fbf6ec;--navy:#14213d;--gold:#b8893b;--soft:#efe6d3;--text:#2a3350;--muted:#5a6478}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--text);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.75}
@@ -146,11 +146,19 @@ body.ar .hero p{margin-left:auto;margin-right:auto}
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 var b=document.getElementById('langBtn');
-b.onclick=function(){
-  var ar=document.body.classList.toggle('ar');
+var T={en:'Websites for small businesses | Alaa Samir',ar:'مواقع للشركات الصغيرة | علاء سمير'};
+function setLang(ar){
+  document.body.classList.toggle('ar',ar);
   document.documentElement.lang=ar?'ar':'en';
   document.documentElement.dir=ar?'rtl':'ltr';
   b.textContent=ar?'English':'العربية';
+  document.title=T[ar?'ar':'en'];
+}
+b.onclick=function(){
+  var ar=!document.body.classList.contains('ar');
+  setLang(ar);
+  try{localStorage.setItem('as-lang',ar?'ar':'en')}catch(e){}
 };
+try{if(localStorage.getItem('as-lang')==='ar')setLang(true)}catch(e){}
 </script>
 </body></html>
